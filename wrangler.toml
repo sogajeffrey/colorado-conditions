@@ -3,7 +3,7 @@
 # Deploy with Wrangler (free tier). See README.md for the full guide.
 #   npx wrangler deploy
 
-name = "jeffventures-colorado"
+name = "colorado-conditions"
 main = "src/worker.js"
 compatibility_date = "2026-12-01"
 
@@ -14,7 +14,7 @@ directory = "./public"
 binding = "ASSETS"
 
 # Custom domain — add this AFTER the first deploy, or add the domain in the
-# Cloudflare dashboard (Workers & Pages → jeffventures-colorado → Settings →
+# Cloudflare dashboard (Workers & Pages → colorado-conditions → Settings →
 # Domains → Add custom domain → colorado.jeffventures.org).
 # Uncomment to manage the route from wrangler instead:
 # [[routes]]
@@ -22,7 +22,7 @@ binding = "ASSETS"
 # custom_domain = true
 
 # Workers Logs — invocation logs, console output, and uncaught exceptions
-# land in the Cloudflare dashboard (Workers & Pages → jeffventures-colorado →
+# land in the Cloudflare dashboard (Workers & Pages → colorado-conditions →
 # Observability). head_sampling_rate = 1 logs 100% of requests.
 [observability]
 enabled = true

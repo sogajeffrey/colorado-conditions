@@ -1,0 +1,31 @@
+# Colorado Conditions — colorado.jeffventures.org
+
+> Live Colorado ski conditions: roads, resorts, and snow — at a glance, before you drive up. Part of the JeffVentures network.
+
+## What this site is
+
+A single-page dashboard for planning a Colorado ski trip. Data refreshes every 10 minutes (road data cached 5 minutes on the server). All content is on the homepage: https://colorado.jeffventures.org/
+
+## Sections
+
+- **Roads to the resorts** — CDOT COtrip conditions, closures, and chain/traction laws for I-70 (Eisenhower Tunnel, Vail Pass), US-40 (Berthoud and Rabbit Ears passes), CO-9, CO-82 (Glenwood Springs–Aspen), US-285, US-50, US-160 (Wolf Creek Pass), US-550, CO-145, and US-6 (Loveland Pass). Includes Colorado's Traction Law (Sept 1–May 31) guidance.
+- **Resorts** — 21 Colorado ski resorts: Aspen Snowmass, Steamboat, Winter Park, Copper Mountain, Arapahoe Basin, Eldora, Vail, Breckenridge, Keystone, Beaver Creek, Crested Butte, Telluride, Loveland, Powderhorn, Sunlight, Granby Ranch, Echo Mountain, Monarch, Wolf Creek, Purgatory, and Silverton. Lift status where available, resort-reported snow (base, 24h, season), and a filter by season pass: Ikon, Epic, Indy, or Independent.
+- **Weather & snow forecast** — Today + next 6 days per mountain area: snowfall in inches, temperatures in °F, wind in mph, snow level, and model range. Headline snowfall from the National Weather Service; model range, snow level, and day/night split from Open-Meteo.
+
+## Data sources
+
+CDOT COtrip (road closures, winter driving conditions, chain/traction laws) · lift status direct from the resorts · resort-reported snow · National Weather Service · Open-Meteo · season-pass affiliations verified against the official Ikon, Epic, and Indy Pass rosters (Dec 1, 2026).
+
+## JeffVentures network
+
+- Home: https://jeffventures.org/
+- Videos: https://videos.jeffventures.org/
+- Shows: https://shows.jeffventures.org/
+- Parks: https://parks.jeffventures.org/
+- Food (JeffEats): https://jeffeats.jeffventures.org/
+- Ski conditions — Tahoe: https://tahoe.jeffventures.org/
+- Ski conditions — Utah: https://utah.jeffventures.org/
+- Ski conditions — Canada: https://canada.jeffventures.org/
+- Ski conditions — Japan: https://japan.jeffventures.org/
+- Ski conditions — Ice Coast: https://icecoast.jeffventures.org/
+- YouTube: https://www.youtube.com/@jeffventures25

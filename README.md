@@ -217,4 +217,4 @@ Edit `public/index.html` or `src/worker.js`, then run
 
 ## Support
 
-[🦋 Follow on Bluesky](https://bsky.app/profile/jeffventures.bsky.social) · [☕ Buy me a coffee](https://buymeacoffee.com/jeffventures)
+[☕ Buy me a coffee](https://buymeacoffee.com/jeffventures)
